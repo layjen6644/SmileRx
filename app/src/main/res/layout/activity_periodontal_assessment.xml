@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/tablePerio"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".PeriodontalAssessment">
+
+    <ImageView
+        android:id="@+id/imgLogo"
+        android:layout_width="154dp"
+        android:layout_height="120dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:srcCompat="@drawable/img_smilerx" />
+
+    <TextView
+        android:id="@+id/txtTitle2"
+        android:layout_width="0dp"
+        android:layout_height="120dp"
+        android:background="#011148"
+        android:padding="10dp"
+        android:text="@string/txt_title2"
+        android:textAlignment="textStart"
+        android:textColor="@color/white"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/imgLogo"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <TextView
+        android:id="@+id/txtName2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="32dp"
+        android:layout_marginTop="10dp"
+        android:text="@string/txt_name"
+        android:textSize="14sp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/imgLogo" />
+
+    <TextView
+        android:id="@+id/txtChartNo2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_marginEnd="32dp"
+        android:text="@string/txt_chartNo"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtTitle2" />
+
+    <View
+        android:id="@+id/divider"
+        android:layout_width="409dp"
+        android:layout_height="1dp"
+        android:layout_marginStart="2dp"
+        android:layout_marginTop="5dp"
+        android:layout_marginEnd="2dp"
+        android:background="#011148"
+        android:backgroundTint="#011148"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtName2" />
+
+    <TextView
+        android:id="@+id/txtTitle3"
+        android:layout_width="350dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/txt_title3"
+        android:textColor="#011148"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/divider" />
+
+    <TableLayout
+        android:id="@+id/tableLayout"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtTitle3">
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/txtParameter"
+                android:layout_width="200dp"
+                android:layout_height="match_parent"
+                android:background="#011148"
+                android:padding="2dp"
+                android:text="@string/txt_parameters"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtStatus2"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:background="#011148"
+                android:padding="2dp"
+                android:text="@string/txt_status"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/txtStage"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:padding="2dp"
+                android:text="@string/txt_stage"
+                android:textAlignment="center"
+                android:textColor="#011148"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/selStage"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:entries="@array/strarr_stage"
+                android:padding="2dp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/txtGrade"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:padding="2dp"
+                android:text="@string/txt_grade"
+                android:textAlignment="center"
+                android:textColor="#011148"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/selGrade"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:entries="@array/strarr_grade"
+                android:padding="2dp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/txtTissue"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:padding="2dp"
+                android:text="@string/txt_tissue"
+                android:textAlignment="center"
+                android:textColor="#011148"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/selTissue"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:entries="@array/strarr_tissue"
+                android:padding="2dp" />
+
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/txtCalc"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:padding="2dp"
+                android:text="@string/txt_calc"
+                android:textAlignment="center"
+                android:textColor="#011148"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/selCalc"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:entries="@array/strarr_calc"
+                android:padding="2dp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/txtTherapy"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:padding="2dp"
+                android:text="@string/txt_therapy"
+                android:textAlignment="center"
+                android:textColor="#011148"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/selTherapy"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:entries="@array/strarr_therapy"
+                android:padding="2dp" />
+        </TableRow>
+    </TableLayout>
+
+    <TextView
+        android:id="@+id/txtTitle4"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="@string/txt_title4"
+        android:textColor="#011148"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="0.5"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/tableLayout" />
+
+    <TableLayout
+        android:id="@+id/tableRiskFactors"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/txtTitle4">
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/txtRiskTier"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:background="#011148"
+                android:padding="2dp"
+                android:text="@string/txt_riskTier"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtPtFactor"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:background="#011148"
+                android:padding="2dp"
+                android:text="@string/txt_ptFactor"
+                android:textAlignment="center"
+                android:textColor="@color/white"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/txtRisk1"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:padding="2dp"
+                android:text="@string/txt_risk1"
+                android:textAlignment="center"
+                android:textColor="#011148"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/selRisk1"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:entries="@array/strarr_riskFactor"
+                android:padding="2dp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/txtRisk2"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:padding="2dp"
+                android:text="@string/txt_risk2"
+                android:textAlignment="center"
+                android:textColor="#011148"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/selRisk2"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:entries="@array/strarr_riskFactor"
+                android:padding="2dp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent">
+
+            <TextView
+                android:id="@+id/txtRisk3"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:padding="2dp"
+                android:text="@string/txt_risk3"
+                android:textAlignment="center"
+                android:textColor="#011148"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/selRisk3"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:entries="@array/strarr_riskFactor"
+                android:padding="2dp" />
+        </TableRow>
+
+        <TableRow
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:padding="2dp">
+
+            <TextView
+                android:id="@+id/txtRisk4"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:text="@string/txt_risk4"
+                android:textAlignment="center"
+                android:textColor="#011148"
+                android:textSize="16sp"
+                android:textStyle="bold" />
+
+            <Spinner
+                android:id="@+id/selRisk4"
+                android:layout_width="200dp"
+                android:layout_height="wrap_content"
+                android:entries="@array/strarr_riskFactor"
+                android:padding="2dp" />
+        </TableRow>
+    </TableLayout>
+
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="55dp"
+        android:layout_marginBottom="55dp"
+        android:backgroundTint="#011148"
+        android:text="@string/btn_back"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <Button
+        android:id="@+id/btnNext"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginEnd="55dp"
+        android:layout_marginBottom="55dp"
+        android:backgroundTint="#011148"
+        android:text="@string/btn_next"
+        android:textColor="@color/white"
+        android:textSize="16sp"
+        android:textStyle="bold"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

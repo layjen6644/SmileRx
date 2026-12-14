@@ -1,0 +1,86 @@
+<resources>
+    <string name="app_name">SmileRx</string>
+    <string name="txt_title1">New Assessment</string>
+    <string name="hint1">Patient Name</string>
+    <string name="hint2">Chart No.</string>
+
+    <string name="btn_back">Back</string>
+    <string name="btn_next">Next</string>
+
+    <string name="txt_name">Patient Name</string>
+    <string name="txt_chartNo">Chart No.</string>
+
+    <string name="txt_title2">Periodontal Health &amp; Systemic Wellness Assessment</string>
+    <string name="txt_title3">1. Clinical Diagnostic Findings</string>
+    <string name="txt_parameters">Clinical Parameter</string>
+    <string name="txt_status">Status</string>
+    <string name="txt_stage">AAP Stage (Severity)</string>
+    <string name="txt_grade">AAP Grade (Speed)</string>
+    <string name="txt_tissue">Tissue Description</string>
+    <string name="txt_calc">Calculus / Buildup</string>
+    <string name="txt_therapy">Recommended Therapy</string>
+
+    <string-array name="strarr_stage">
+        <item>Select</item>
+        <item>Stage I (mild)</item>
+        <item>Stage II (moderate)</item>
+        <item>Stage III (severe)</item>
+        <item>Stage IV (advanced)</item>
+    </string-array>
+
+    <string-array name="strarr_grade">
+        <item>Select</item>
+        <item>Grade A (slow)</item>
+        <item>Grade B (moderate)</item>
+        <item>Grade C (rapid)</item>
+    </string-array>
+
+    <string-array name="strarr_tissue">
+        <item>Select</item>
+        <item>Healthy</item>
+        <item>Mild Inflammation</item>
+        <item>Moderate Erythematous</item>
+        <item>Severe Edematous/Fibrotic</item>
+    </string-array>
+
+    <string-array name="strarr_calc">
+        <item>Select</item>
+        <item>Light/Supragingival</item>
+        <item>Moderate/Subgingival</item>
+        <item>Heavy/Calculus Bands</item>
+    </string-array>
+
+    <string-array name="strarr_therapy">
+        <item>Select</item>
+        <item>Routine Prophylaxis</item>
+        <item>Scaling in the Presence of Inflammation</item>
+        <item>Scaling and Root Planing</item>
+    </string-array>
+
+    <string name="txt_title4">2. Contributing Risk Factors &amp; Amplifiers</string>
+    <string name="txt_riskTier">Risk Tier</string>
+    <string name="txt_ptFactor">Identified Patient Factor</string>
+    <string name="txt_risk1">Risk Factor 1</string>
+    <string name="txt_risk2">Risk Factor 2</string>
+    <string name="txt_risk3">Risk Factor 3</string>
+    <string name="txt_risk4">Risk Factor 4</string>
+
+    <string-array name="strarr_riskFactor">
+        <item>Select</item>
+        <item>Suboptimal Oral Hygiene</item>
+        <item>Tobacco use / Vaping / Other</item>
+        <item>Diabetes Diagnosis</item>
+        <item>High Blood Pressure / CVD</item>
+    </string-array>
+
+
+    <string name="txt_title8">Home-Care Recommendations</string>
+
+    <string name="txt_title9">Patient Report</string>
+    <string name="txt_scanQR">SCAN FOR YOUR PERSONALIZED REPORT</string>
+    <string name="btn_done">Done</string>
+
+    <string name="txt_title10">Your Oral Health Report &amp; Personalized Home-Care Plan</string>
+    <string name="txt_snapshot">Oral Health SnapShot</string>
+    <string name="txt_routine">Your Daily Routine</string>
+</resources>
